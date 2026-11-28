@@ -1,5 +1,5 @@
-const CACHE='gravity-frontier-v73';
-const ASSETS=['./','./index.html?v=73','./manifest.webmanifest','./icon-192.png','./icon-512.png','./multiplayer-bridge.js','./ai-training-lab.js'];
+const CACHE='gravity-frontier-v74';
+const ASSETS=['./','./index.html?v=74','./manifest.webmanifest','./icon-192.png','./icon-512.png','./multiplayer-bridge.js','./ai-training-lab.js'];
 
 self.addEventListener('install',event=>{
   event.waitUntil((async()=>{
